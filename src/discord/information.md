@@ -74,7 +74,6 @@ If an account claiming to be related to the project is not displayed here, it is
 * GitHub - The project's [GitHub organization](<https://github.com/orgs/NFSCO>).
 * Ko-fi - The project's [Ko-fi page](<https://ko-fi.com/nfsco>).
 * Patreon - The project's [Patreon page](<https://patreon.com/c/NFSCO>).
-* X - The project's [X profile](<https://x.com/race_bin_casino>).
 * X - <@172384625245683712>'s [X profile](<https://x.com/__usercall>).
 * NFSMods - <@172384625245683712>'s [NFSMods profile](<https://nfsmods.xyz/user/444>).
 
