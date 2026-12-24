@@ -32,18 +32,19 @@ The server's administration reserves the right to amend any rules at any time wi
 :crown: <@&851893244015280129> Reserved for the founders of the project, <@172384625245683712> and <@109346134979264512>.
 :fleur_de_lis: <@&481177555223838730> Reserved for active project contributors.
 :dollar: <@&863878850517270579> Members who have supported the project with donations. Same permissions as <@&481177555223838730> members.
-:trophy: <@&1356274441633534104> Members who have participated and won an official tournament in the high-class group.
+:trophy: <@&1356274441633534104> Members who have participated and won an official tournament.
 :sparkles: <@&659659162674003989> Members who have boosted the Discord server.
 
 ## Text Channels
 * :satellite: <#725652414451023912> You are here. Important information about the project and the Discord server.
 * :mega: <#481174858055548928> Project-related announcements.
-* :wrench: <#721834000427253890> Development-related content.
+* :wrench: <#721834000427253890> Upcoming or interesting project-related content.
+* :frame_photo: <#1585618274828296234> Images and videos throughout the years.
 * :classical_building: <#593489606444449950> Testing-related discussion.
 * :notepad_spiral: <#481942198993289220> Discord server logs.
 * :page_facing_up: <#743912688584753173> GitHub organization logs.
-* :test_tube: <#718118468008018022> Testing-related announcements.
 * :night_with_stars: <#481833169906040862> A general channel for <@&863878850517270579> and <@&481177555223838730> members. Read the room. International discussion is allowed.
+* :test_tube: <#1584961208941813800> Testing-related announcements.
 * :speech_balloon: <#481831073249230858> Talk about interesting and appropriate topics. Use your best judgement and read your messages before posting them.
 * :card_index: <#481831313662410752> Post memes.
 * :camera_with_flash: <#481832493499023372> Share your screenshots, images, videos, music, and other media.
